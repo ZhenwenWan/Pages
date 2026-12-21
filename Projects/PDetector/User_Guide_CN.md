@@ -1,12 +1,14 @@
 # PDetector 用户指南
 
+## 应用访问
+
+如需申请应用访问权限或获取安装包，请通过 <aw4wzw@gmail.com> 联系项目作者。收到应用后，打开应用文件夹并按下方启动说明运行。
+
 PDetector 是面向一维五层全 InP 光电探测器的本地浏览器应用，包含仿真器、PINN 代理、校准器、逆向设计器四个工作区。公开项目页介绍方案，实际数值计算在本机 Python 服务中运行。
 
 ## 1. 安装与启动
 
 ```powershell
-git clone https://github.com/ZhenwenWan/PDetector.git
-cd PDetector
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt
 .\run_PDetector.ps1

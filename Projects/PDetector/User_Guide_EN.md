@@ -1,12 +1,16 @@
 # PDetector
 
+## Application access
+
+To request application access or an installation package, contact the project author at <aw4wzw@gmail.com>. After receiving the application, open its folder and follow the launch instructions below.
+
 Local browser framework for model-based photodetector design and optimization.
 It has four workspaces: **Simulator**, **PINN surrogate**, **Calibrator**, and
 **Inverse designer**. All devices have five fixed layer roles in a 1D all-InP
 stack. APD1DSolver and the Reference avalanche/optical/thermal model supply the
-native numerical physics; their source files are preserved.
+native numerical physics.
 
-From the APD folder, launch:
+From the supplied application folder, launch:
 
 ```powershell
 .\run_PDetector.ps1
