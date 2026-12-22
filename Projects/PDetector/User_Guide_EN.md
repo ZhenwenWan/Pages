@@ -2,11 +2,11 @@
 
 ## Public source download
 
-PDetector source code is publicly available at https://github.com/ZhenwenWan/PDetector. Download the source ZIP at https://github.com/ZhenwenWan/PDetector/archive/refs/heads/main.zip or clone the repository. No account or access request is required.
+PDetector source code is publicly available at https://github.com/ZhenwenWan/PDetector. Clone the repository to get the source. No account or access request is required.
 
 ## Install Python and dependencies
 
-Use 64-bit Python 3.12. Extract the source ZIP, or run git clone https://github.com/ZhenwenWan/PDetector.git. Open a terminal in the PDetector folder, run py -3.12 -m venv .venv, then .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt. The first dependency installation needs internet and can take several minutes.
+Use 64-bit Python 3.12. Clone the repository with git clone https://github.com/ZhenwenWan/PDetector.git. Open a terminal in the PDetector folder, run python3.12 -m venv .venv, then .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt. The first dependency installation needs internet and can take several minutes.
 
 ## Start the application
 

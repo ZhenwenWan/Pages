@@ -2,11 +2,11 @@
 
 ## 公开源码下载
 
-PDetector 源代码已公开：https://github.com/ZhenwenWan/PDetector。可从 https://github.com/ZhenwenWan/PDetector/archive/refs/heads/main.zip 下载源码 ZIP，或克隆仓库。无需账号或申请访问权限。
+PDetector 源代码已公开：https://github.com/ZhenwenWan/PDetector。可克隆仓库获取源码。无需账号或申请访问权限。
 
 ## 安装 Python 与依赖
 
-使用 64 位 Python 3.12。解压源码 ZIP，或运行 git clone https://github.com/ZhenwenWan/PDetector.git。在 PDetector 文件夹打开终端，先运行 py -3.12 -m venv .venv，再运行 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt。首次安装依赖需要网络，可能需要数分钟。
+使用 64 位 Python 3.12，运行 git clone https://github.com/ZhenwenWan/PDetector.git。在 PDetector 文件夹打开终端，先运行 python3.12 -m venv .venv，再运行 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt。首次安装依赖需要网络，可能需要数分钟。
 
 ## 启动应用
 
